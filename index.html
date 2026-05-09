@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blackjack</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game">
+      <h1>Blackjack</h1>
+
+      <section class="status-panel">
+        <p id="statusMessage">Press "Start Game" to play.</p>
+      </section>
+
+      <section class="table">
+        <article class="hand">
+          <h2>Dealer</h2>
+          <div id="dealerCards" class="cards" aria-label="Dealer cards"></div>
+          <p class="score">Score: <span id="dealerScore">0</span></p>
+        </article>
+
+        <article class="hand">
+          <h2>Player</h2>
+          <div id="playerCards" class="cards" aria-label="Player cards"></div>
+          <p class="score">Score: <span id="playerScore">0</span></p>
+        </article>
+      </section>
+
+      <section class="controls">
+        <button id="startBtn" type="button">Start Game</button>
+        <button id="hitBtn" type="button" disabled>Hit</button>
+        <button id="standBtn" type="button" disabled>Stand</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
